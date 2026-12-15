@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "Atualização automática diária da base Safeguard e atualização do OFFICE DESK por dentro do app.",
+  "pub_date": "2026-12-15T15:36:51Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMm1xUEZLblA5Rm9id3FMS2pBVFl1b0RvRUZkbWxxRjJNRU1BbHB4YVR5dm1BdUF4dGZTL25uTUFJRHpySGUzOXJnQ2ZObXoraDNzak5vR2NlZWtBMlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3MTE2CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi4wCi9iTnRnbEtHaG9yd1RsWnBiN3lLN2wzRDkyODl1OWRaRS9wQjd1OUYraE1FeEhtKzZCRnVmM3VvQXVkR2VNQnR6aURHQ2EyWlFMRjMxdzVRTjdxV0J3PT0K",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.0/OFFICE-DESK_0.2.0_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMm56cWMwcWpSazdBYnhaQWR5eUpXZTNJNWNWc3ZaYXdEdjMyMVZqbFhpQ1hjMjNmTlVQNGlLdzNZSmRMZTlXZmJlVkZhRGRzelZMck5wK2pZTlhtalFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ5MDExCWZpbGU6T0ZGSUNFLURFU0tfMC4yLjBfeDY0LXNldHVwLmV4ZQp4OVhXVUNQbkhUUU1iYjVjaHhwMjRkMmZ2Q0diOG5oWTBMUk8yUXBVQTRWSjVia0MxSlN2ZFN6RllrbWYyMmVyRDR1aFIxR2N5R21LcVJibE5HZytDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.0/OFFICE-DESK_0.2.0_x64-setup.exe"
+    }
+  }
+}
