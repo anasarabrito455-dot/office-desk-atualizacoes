@@ -1,15 +1,15 @@
 {
-  "version": "0.2.3",
-  "notes": "Aviso na tela quando a importação da base termina; lançamento de pastas bloqueado durante a importação; atualização automática a partir das 08:00.",
-  "pub_date": "2026-12-22T00:35:31Z",
+  "version": "0.2.4",
+  "notes": "A atualização da base agora lê também a aba Follow-up de cada inspetor, para identificar o OTYPE desses trabalhos.",
+  "pub_date": "2026-12-22T00:47:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmtMeDNwM3FWeTBKVHFsZGpGdXBEQU5HQ2lIa1pqVFFWMmJ5QVVOa1ZEV2RNNlMrTzZMRzh5eFE0KzExQmhBVXRzMjJCdmtLckxpdmVGVUN3UUVJVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5NDc4CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi4zCkUybkZxWE50dkhkbncwN1VKc05uWUlZMFBRMEoyRWYzZVhPbDNNdkRpbmVCeGJORmpYR2ViS0UxV1ozOGk2a3NvbE9BQ3I1MG5Vc0xzSThyT1NwSUR3PT0K",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.3/OFFICE-DESK_0.2.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnQxWWVuR2NnMmt0dFBBdy9aMWlSdm0rUVZNQUpxSCtrK1VnRlpSZ1hiWVlGOVJVZUFXbXh0bUFPMXlCUDVzQW42a1FJdzNGcjA4MkowY0c4ZUF5V2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwMjI4CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi40CjVWNVBJaGV2L0FjQTNOYlhTQzh2dkE5MkVsdVlKUzh1RkxTWmpQWEE1S2ZmeVpoa0REZkozeXFsa3hUeEgrUFIwUGFrWDh2RTEzdkZSczJ2Nm94bERnPT0K",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.4/OFFICE-DESK_0.2.4_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmpTQ29tUWEvVkJyeXJpRFJvdXllZmNhSUtCOUtKZDNYZTJsNUMyMFZjaUlzbEIyZjZpVk1DcVZGRmFEODQrd2U5MVZnU20rSGNzQ1JxSVp0eS9RTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5NzMxCWZpbGU6T0ZGSUNFLURFU0tfMC4yLjNfeDY0LXNldHVwLmV4ZQpPYzJtMTE3dXFOcDF4M2FQZ3IyVlk1OFk0Zm1uZnVucjIxL1puQkVmZ2pJZlgySGZQQWtzMXkyQ2FQK2Fhby9qMVcwZVM0WlV0STFlTnFKNHNpMGlCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.3/OFFICE-DESK_0.2.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnF2MFdDaUptRjRDK1pJcFcrVUFiZVV6M3N1dGFQWE5BMFRJZ2FwUHgwYVNxcXM1T0pJK2M2K1FhYThCSmthdytieWdHRkVFR2JrMGpkMXBhcGVsM0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwNDMyCWZpbGU6T0ZGSUNFLURFU0tfMC4yLjRfeDY0LXNldHVwLmV4ZQpEZjRVOGcxdVcrbDZtVzF2WlpWclhvMEhLd1lQRi9aSkQ2MXBPamhaUTUvMUZTaDdHU1QzanZuaG9BbmJlWVZ2ZURoUm1zQ3A2RGpXUFg4Z0RxbFpCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.4/OFFICE-DESK_0.2.4_x64-setup.exe"
     }
   }
 }
