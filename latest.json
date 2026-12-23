@@ -1,15 +1,15 @@
 {
-  "version": "0.2.6",
-  "notes": "Relatório escrito para cada inspetor em Relatórios > Resumo diário: quantidades do dia e o número das ordens canceladas, com erro e não preenchidas, pronto para copiar.",
-  "pub_date": "2026-12-23T16:27:59Z",
+  "version": "0.2.7",
+  "notes": "Relatório do inspetor: o tipo de trabalho (OTYPE) aparece ao lado das ordens canceladas, com erro e não preenchidas.",
+  "pub_date": "2026-12-23T16:37:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmllbHBYQ3IxWTBNSDZMSEpsTmQvbXpQK1NVSFdhdm1yK09SMno4RGtCQjBWMGl6K21kckMraENnYnlwbXdTVjNraGZhZnV5a28vOVRNMmxZK2RYNUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzMDM3CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkF0SFR0Slp2V2xCM3lCckVtWHcwNEMrOU5sbGdPV1pJenNMbWt0aFdSekozeGttS2t1aXAzRHJkZFNFbHJKUHJqNjBUM1hPT2FueVk1a25Udi9YWkR3PT0K",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.6/OFFICE-DESK_0.2.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnZDMDFONWZRNm52aE1vWnEwVVJoWkkySkQ2TzV3Mmk2VzJLdWplbkxEeUJBOElwd1M1UXF5VGxSRnErUFc3YlJBelczY2FiaFFGNFRMV0RERmM4V0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzNTQ5CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi43CnFiSkc2ckcwcFpJVnJWeG1BbEVsMHpWa29LeXphTzBha3lOd2UyZUZPZ09kZTdJVERpYkRIdURjdllxYlBBWmRlNENiQVFBS3ptaFllczFpVVBzVEN3PT0K",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.7/OFFICE-DESK_0.2.7_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMm1uYVNFdUJPclQ4TTZud3BkR3h4RmdDWXBmUG0vSnhoMi9haDVtdkZac2k3QjRhWlVDbWhaVXJGVjdhNHpBelBrdlhqOUdCNDk0ZE5CZ0ZBRFROTkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzMjc5CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjZfeDY0LXNldHVwLmV4ZQo5Q2FhVDZJbDJmSEI5c2FZT0ZIeG50R2w5c3lkVmRldFNhMlpTK1JpczR1WU1EZlVGaks3Q3hoSHE3QTYzSTVGRHF3Z29ZUnIvYUR6UFFjekZyUi9EQT09Cg==",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.6/OFFICE-DESK_0.2.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmxmTkZqK3l1QkM0WGJlSmI2SGxwSGE5YXNERUc1bGdWTmVCbWx2VlRNSmxneUxuSExkT1E4TUZjU0M0QXJubEUvdEpVc3B1elo5THAvYmtXYStoTkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzODI2CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjdfeDY0LXNldHVwLmV4ZQppWTBEV1daa1FqbzlUaGZlcTdNMlp4YTYzRmF5R3BSVUNVclpHRFpkNlk2b2dWVHBwNzZmQlNaWWZlcTFOZ2FhajlxTUVPRHNMWWdLSkFSL3kyY1hBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.7/OFFICE-DESK_0.2.7_x64-setup.exe"
     }
   }
 }
