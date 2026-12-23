@@ -1,15 +1,15 @@
 {
-  "version": "0.2.5",
-  "notes": "Nova aba Cobranças no Financeiro: cobrança semanal dos inspetores, semanas acumuladas, PDF único e registro de pagamento.",
-  "pub_date": "2026-12-22T01:05:07Z",
+  "version": "0.2.6",
+  "notes": "Relatório escrito para cada inspetor em Relatórios > Resumo diário: quantidades do dia e o número das ordens canceladas, com erro e não preenchidas, pronto para copiar.",
+  "pub_date": "2026-12-23T16:27:59Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMm56M1hHSGxKajU5OE4rQXlwazlyZWZ1MkR4MndPK0dZdndRT0VMTW5zSW1PcDhieG9xUldwRnpQMFowVEk1Z0xtSVFtWncvL0JaU3VmWXprUkZjVGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAxMjI0CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi41CmM0YUZHMEw4VTE0Ti9IMDE5aldWK0EyNnRqU0xKcXppMERUU3RvUnhBWll4NGIrangrMjd2WTJ2VlNMNzAvQ05DSmswRXg2RzFBa0pSK1lWb3plK0NBPT0K",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.5/OFFICE-DESK_0.2.5_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmllbHBYQ3IxWTBNSDZMSEpsTmQvbXpQK1NVSFdhdm1yK09SMno4RGtCQjBWMGl6K21kckMraENnYnlwbXdTVjNraGZhZnV5a28vOVRNMmxZK2RYNUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzMDM3CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkF0SFR0Slp2V2xCM3lCckVtWHcwNEMrOU5sbGdPV1pJenNMbWt0aFdSekozeGttS2t1aXAzRHJkZFNFbHJKUHJqNjBUM1hPT2FueVk1a25Udi9YWkR3PT0K",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.6/OFFICE-DESK_0.2.6_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmxnU0pkQkZ5NlpBRDJFR0hPbHQzZU9wdjJoc0Q4NEtwMjJDN2JnWGxlTkViWEI3SFNkNFFuamVMYVZ2K0ttTTZsZlZuWXRvUUpqTGVsQVQwMHMvc3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAxNTA3CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjVfeDY0LXNldHVwLmV4ZQpWV1NhdldWc21mNWhxanh1QTdQcVVUK3dwR1lqM3Z0elo0UXRPKzFFUlB1aVpVMm5ybk5neFl2dmFGRDRia2tzZFNmMFZ2MUFoMkZWU0VKT2ducEdBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.5/OFFICE-DESK_0.2.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMm1uYVNFdUJPclQ4TTZud3BkR3h4RmdDWXBmUG0vSnhoMi9haDVtdkZac2k3QjRhWlVDbWhaVXJGVjdhNHpBelBrdlhqOUdCNDk0ZE5CZ0ZBRFROTkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzMjc5CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjZfeDY0LXNldHVwLmV4ZQo5Q2FhVDZJbDJmSEI5c2FZT0ZIeG50R2w5c3lkVmRldFNhMlpTK1JpczR1WU1EZlVGaks3Q3hoSHE3QTYzSTVGRHF3Z29ZUnIvYUR6UFFjekZyUi9EQT09Cg==",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.6/OFFICE-DESK_0.2.6_x64-setup.exe"
     }
   }
 }
