@@ -1,15 +1,15 @@
 {
-  "version": "0.2.8",
-  "notes": "Cobranças: novo quadro Pagamento dos OFFICE, com o valor de cada um por semana e o PDF.",
-  "pub_date": "2026-12-29T02:35:58Z",
+  "version": "0.2.9",
+  "notes": "Avisos dos inspetores (Telegram) na coluna Aviso de Serviços e na prévia da pasta.",
+  "pub_date": "2026-12-29T02:58:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmwwQWQ3eHYrbVZndUFrQjRWSmNybzFQY3dtOE9iUllZeGdyVU52Wk5GM0x5cFRWNzlYRmVaMmZKb3hNZjZSNUI5aUsxNm1Wby9ielk4cFV2VXlWWndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEwNjE2CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi44CmRUdktPV2htMEhQMUQrSW52Ky82MDJXaytHbWZsVXZPV1VLbFVxSzNrU1Nwa2c2VUEzcExUaFF4MzNWOWcwY1FVQm10a1pxa242SnZnaXl3MWY2OUJnPT0K",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.8/OFFICE-DESK_0.2.8_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnZuZzFGdTRUeDh2VDBKTVBCVDkwREpYZVVreS94a2E4V2R5WW5kK2llWGV0akFyaXVVOHlxUDVYcTdzRWhXVlQwUWl3MWd0SFdKdGtkMW1NUFM1eVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyNzg3CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi45Clk0L0RTK0d2bnV0UFJmbHkvVUx4RHo2STM3Z3FNZ1N2UXdMU0ZDNVRuYmFaZ2FZSHVYZTZvMVliYnlzV1RlS1JzZndWWkJhYjBkaXhkRFZ3N2p4MkNnPT0K",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.9/OFFICE-DESK_0.2.9_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnJ0cXJ6QUJFTjZzWCtTdmo1MHFWMCtQUloxVG1ueGgrbGJ4dHFRdVpyQUxsajd2TWFISnR5MDlpbjhlWFlaMm5yREZyREEzaVNVWllDM3hHVk5jcFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTExNzU4CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjhfeDY0LXNldHVwLmV4ZQpTcitSR3VSdWxqOFN1cEoxaisyem9NcTg1dU9lVTBmckdqSDFrekY1T092djhtNGxUOHRRMFFXenFIbkhmcE9UYVA1VlVrOTBDaGlWMmRIMjMrSXdEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.8/OFFICE-DESK_0.2.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmlpZ1NFWTlucUc1ZllRUEQveERqcFU4M2NNZ0wzT1RySVp4MzBrZGdrdStoUm45S0xjVjc3U2c5STU1c3FZNEY3d3JCQ05oR3Y1Z2xaUmFvYXJFdnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEzMDkxCWZpbGU6T0ZGSUNFLURFU0tfMC4yLjlfeDY0LXNldHVwLmV4ZQp5dFpGakpwbCt6Ukt3M1ZaWEtoWUNhTlJKK05CcDBOaHpFZHY3WVd1L3ZCRVhnKytqRjBTV0ZXTDc1UE9iUG5BMmdTZDRoQnF1Z3VkWlY5ODNmd1BEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.9/OFFICE-DESK_0.2.9_x64-setup.exe"
     }
   }
 }
