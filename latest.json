@@ -1,15 +1,15 @@
 {
-  "version": "0.2.10",
-  "notes": "Configurações: marcar a equipe do Telegram pelo nome.",
-  "pub_date": "2026-12-29T03:15:54Z",
+  "version": "0.2.11",
+  "notes": "Serviços com visual novo, inspetor automático pela planilha do dia e avisos só do próprio dia.",
+  "pub_date": "2026-12-29T03:39:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMmd4UGpRUnpDREVOcXgraElRODFMYnRxSVY0QmZqQVh5MUllcVFUajVOSnhuUUhxVUdnNTVxUTJrcStrcTllSURjaGVMK1VOMlNjS1JFd1UxSTVSc0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEzODU2CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xMApaUTZLNHZka1hCNVdnWUJ3bHl6aXpYWENESitqa0M2Wi8yK1VHV0lLTjM5U1k3U0RXWUdRMXE5clc1Z2RjemUvSzJpU25NQm8remlKbUtTQ0hEK2VEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.10/OFFICE-DESK_0.2.10_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMm15dHk1Vjd2bVM4ZjFGN1FOU3g3WFVvY3YwYjdZM2tIb1BwKzRJOW9GSFpGT2Robm9JaUJrNUhIeGJiUVQ5aEs2aStsek1WeFhNdUdaUEpPMklpdGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1MjQ2CWZpbGU6T0ZGSUNFIERFU0suYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xMQpDMi9hVDdKeVZ5RkJKTDBEZDhXZU1kdkQvTGp6SlJpY21haytVb0ttZVdwYWZtMExWU2VlOVNYZVFOMWRlTjNHOG00REJMc1YyUnIyWlBOclJ1dXNCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.11/OFFICE-DESK_0.2.11_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnRVMS9NelpteXhOUllPVURXTGU0bjdoeEt2VHdBZ09XeFo0VzJXcThlQi9GOW1BSEhmbTZaekYvMkRnTFZkL3BsaTRGeWtwc2tNaTl6Y2VaajY3WUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0MTU0CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjEwX3g2NC1zZXR1cC5leGUKWXNGbzErMS96bVhzd05hNzZNaGJFSzNRcHY2bTVXTXNSeWRGOTdGSWgvMjEwZUkrVFEwMU1NMmpOcEVseHd1eHN6T0ZjWTl6V3A1NnhFd3VyTldVQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.10/OFFICE-DESK_0.2.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYzdkYm9JejBsMnZIa09PZmwvZnVpRUtsU1d3R3poQVNUMnVjbzk0cEo2UVQrWGF6NlNVVUJYVWdRZWVWWGV5eTdkTzVpSk8zQWZ5enFIamdJVEVVdVV0Q2NhYVlPeXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1NTY1CWZpbGU6T0ZGSUNFLURFU0tfMC4yLjExX3g2NC1zZXR1cC5leGUKbUd4dytVU0laVlRJcUJERjIzMHVzZ0lSQlB4WUMxSXVoaWNrUDdFcDltcGgyVEx6c3E1blJWZmJyN2txMVE2OCtORUFYdTdFYlhub2Uxa3hwcDEzRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/anasarabrito455-dot/office-desk-atualizacoes/main/0.2.11/OFFICE-DESK_0.2.11_x64-setup.exe"
     }
   }
 }
